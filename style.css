@@ -1,0 +1,223 @@
+*{
+    margin: 30px auto;
+    padding: 0 ;
+}
+.container{
+    max-width:1280px;
+    width:100%;
+    margin:0 auto;
+    font-family: "Open Sans", sans-serif;
+}
+/* banner section*/
+
+.banner-parent{
+    position:relative;
+    text-align: center;
+    margin: 50px auto;
+}
+.banner-image img{
+    width:100%;
+    display:block;
+}
+.banner-parent .text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    color:rgb(133, 14, 245);
+    text-align:center;
+}
+.banner-parent .text p,
+.banner-parent .text h1{
+    padding:5px;
+}
+.banner-parent .text p{
+    font-size: 2rem;
+}
+.banner-parent .text h1{
+    font-size: 4rem;
+}
+/* new year section */
+.newyear-contant{
+    text-align: center;
+}
+.newyear-contant h1{
+ color:rgb(255, 8, 0);
+ padding:20px;
+ font-size: 3rem;
+}
+.newyear-contant p{
+    color:orange;
+    padding:8px;
+}
+.newyear-contant img{
+    margin:60px auto;
+}
+/*welcome section */
+.welcome-parent{
+    position:relative;
+}
+.welcome-img img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+.welcome-text{
+    color:aliceblue;
+    position:absolute;
+    top:15%;
+    left:10%;
+    transform:translatey(-50%,);
+}
+.welcome-text h1{
+    font-size: 4rem;
+}
+.welcome-text .btn{
+    background:none;
+    border:none;
+    margin-top:50px;
+}
+.welcome-text .btn a{
+    color:aliceblue;
+    text-decoration: none;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+/* new park*/
+.new-park{
+    background-color: #f7e4e4;
+    margin:50px auto;
+    text-align: center;
+    padding:80px 0px;
+}
+.new-park .bttn{
+    background-color:rgb(255, 0, 0);
+    border:none;
+    margin-top:40px;
+    border-radius: 0px 7px 0px 7px;
+}
+.new-park .bttn a{
+    color:aliceblue;
+    text-decoration: none;
+    padding:10px 5px;
+    font-size:1.5rem;
+    cursor:pointer;
+    border-radius: 5px 0px 5px 0px;
+}
+/* best offer section */
+.best-offer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:100px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.best-offer-text h3{
+    color:red;
+    padding:10px 0;
+}
+.best-offer-img img{
+    border:10px solid red;
+    border-radius: 50%;
+    padding:15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.best-offer-textimg h2{
+    color:red;
+    padding:10px 0;
+}
+.best-offer-textimg img{
+    padding:20px 0;
+}
+/*holiday section*/
+.holiday-parent-content{
+    text-align: center;
+}
+.holiday-parent{
+    margin:40px;
+    position:relative;
+}
+.holiday-parent-image .img1{
+    text-align: right;
+}
+
+.holiday-parent-image img{
+    max-width: 100%;
+    height:auto;
+}
+
+
+/*gellary section*/
+.gellary-content h3{
+    color:orangered;
+}
+.gellary-img{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:8px;
+    grid-auto-rows:450px;
+}
+.gellary-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+/*subscribe section*/
+.subscribe-parent{
+    background-color: #f8a6a6;
+    text-align: center;
+}
+.subscribe-section{
+    width: 100%;
+    display:flex;
+    align-items: center;
+    width: 600px;
+   
+}
+.subscribe-section input{
+    width: 350px;
+    height:50px;
+    border: none;
+    outline: none;
+    padding: 0 30px;
+    font-size: 16px;
+    background: #fff;
+    border-radius: 50px 0 0 50px;
+}
+.subscribe-section button{
+    width: 250px;
+    height:50px;
+    border: none;
+    cursor: pointer;
+    background: #FF0000;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 0 50px 50px 0;
+    transition: 0.3s;
+}
+/*footer section*/
+.footer-parent{
+    text-align: center;
+    background-color: black;
+    color:white
+}
+.footer-text{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.footer-text-img div{
+    display:flex;
+}
+.footer-loc{
+    display:flex;
+    justify-content: space-between;
+}
+.footer-loc .btnn{
+    background:none;
+    border:none;
+    color:white;
+    cursor: pointer;
+}
