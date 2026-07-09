@@ -139,8 +139,14 @@
     margin:40px;
     position:relative;
 }
+.holiday-parent-image{
+    position:relative;
+}
 .holiday-parent-image .img1{
-    text-align: right;
+    position:absolute;
+}
+.holiday-parent-image .img2{
+
 }
 
 .holiday-parent-image img{
